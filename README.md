@@ -71,8 +71,3 @@ echo-bot/
 └── README.md
 ```
 
----
-
-## License
-
-MIT
